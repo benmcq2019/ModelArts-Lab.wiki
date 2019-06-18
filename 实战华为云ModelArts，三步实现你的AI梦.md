@@ -21,15 +21,14 @@
 
 输完保存即可
     怎么样是不是三分钟就搞定了！！！接下来的操作嘛十分钟最多啦！！！
-    
     二、使用自动学习构建你想识别啥就识别的识别应用
-    
     窈窕淑女、君子好逑嘛，我们就来个美女识别咯！！！
-    
-    1) 创建一个OBS桶，桶名命名为“ai-course-beauty”，同时在创建的OBS桶下创建文件夹“/beauty/wife”。哈哈，一切尽在不言中。
+1) 创建一个OBS桶，桶名命名为“ai-course-beauty”，同时在创建的OBS桶下创建文件夹“/beauty/wife”。哈哈，一切尽在不言中。
+
 ![](http://static.zybuluo.com/mcqlyxx/5hnsb6ucdhfy1ybzbd5fzikc/8.jpg)
 
 命名
+
 ![](http://static.zybuluo.com/mcqlyxx/5nr3z1k5xc20uaipl1ku45yx/9.jpg)
 
 打开桶，找到对象菜单
@@ -37,14 +36,41 @@
 ![](http://static.zybuluo.com/mcqlyxx/qdv61ds72qjtkrywunpyma0p/10.jpg)
 
 新建完毕
-    2）回到ModelArts直接打开自动学习菜单，点击图像分类下的创建项目。
+
+2）回到ModelArts直接打开自动学习菜单，点击图像分类下的创建项目。
 
 ![](http://static.zybuluo.com/mcqlyxx/uu6lj5hy9uuwbnrldecyd218/11.jpg)
 
- 按箭头点击即可
+按箭头点击即可
 选择刚刚建好的桶
 
- ![](http://static.zybuluo.com/mcqlyxx/ip9xy8rfbkoi16aeqhut11wu/12.jpg)
+![](http://static.zybuluo.com/mcqlyxx/ip9xy8rfbkoi16aeqhut11wu/12.jpg)
 
+点击创建项目即可
+
+![](http://static.zybuluo.com/mcqlyxx/uwognfxhonmrgbpao1wkqwzp/13.jpg)
+
+这些完成就已经完成了整个项目的环境部署了，
+接下来我们开始具体图片上传，图片训练，模型部署，最后进行验证。
+这五步了，是不是很快，快到你不知道怎么就完成啦！！！哈哈
+第一步：上传你要训练的图片，我就选择我最爱的啦！
+![](http://static.zybuluo.com/mcqlyxx/hbwh0l2nk3eb7cfaky7qslvu/14.jpg)
+
+批量选择、批量上传，一个字爽！
+
+![](http://static.zybuluo.com/mcqlyxx/62kczw3onn4elz824jshh9mf/15.jpg)
+
+![](http://static.zybuluo.com/mcqlyxx/47810dydzvq8ee8ztw7hc58n/16.jpg)
+
+![](http://static.zybuluo.com/mcqlyxx/pbguoan7ba9bzmk63abf3dlu/17.jpg)
+
+点击即可，都是美女看的眼花，千万不要标记错哦！！！
+第二步：开始训练
+![](http://static.zybuluo.com/mcqlyxx/oyicvqd5lw3ykkt6iwllpdps/18.jpg)
+
+简单到我想不出文字来描述了，
+省时间操作，可以修改训练时间。
+
+![](http://static.zybuluo.com/mcqlyxx/9tpe7ed2gf607daz8y4uqbvo/19.jpg)
 
 
