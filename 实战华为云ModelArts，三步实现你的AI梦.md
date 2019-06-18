@@ -73,4 +73,37 @@
 
 ![](http://static.zybuluo.com/mcqlyxx/9tpe7ed2gf607daz8y4uqbvo/19.jpg)
 
+图片少就15分钟了
+其实，我计时了下，如果，你对这个平台熟悉后，操作时间绝对小于系统的训练、部署时间的！这时候可以来把王者！！！哈哈哈！！！
+
+![](http://static.zybuluo.com/mcqlyxx/gh38qjdquwyemqz0q483h2lj/20.jpg)
+
+第三步：部署
+
+![](http://static.zybuluo.com/mcqlyxx/y112u9dfh7q96ow015gwpkhx/21.jpg)
+
+这是刚刚训练的结果，准确率有点惨，说明了什么，说明了只要是美女那就是一样的美啦！！！接下来点击部署即可咯！！！
+
+![](http://static.zybuluo.com/mcqlyxx/mhxd8y4nqy5mpmulnoepp1j8/22.jpg)
+
+成功，ok 我们试试效果
+
+![](http://static.zybuluo.com/mcqlyxx/7gf7o7t279vhpxzmwqqb5inw/23.jpg)
+
+哈哈果然美女容易眼盲啊，AI也不例外！！！
+一共也就花了二十分钟，所以，我又训练了另一种，结果就好多了！！！
+
+![](http://static.zybuluo.com/mcqlyxx/k459ojew6pogz3sl124flszy/24.jpg)
+
+办公设备识别
+
+### 总结下：
+
+以往想学习了解AI，会遇到长时间、高成本、高投入、复杂繁琐的AI开发流程。
+
+![](http://static.zybuluo.com/mcqlyxx/bavzqybfxe6cnms41b7rmqhf/25.jpg)
+
+    就如本次训练华为云提供的云上硬件运行环境，这还是起步训练！
+    阻挡了多少对AI有兴趣的人。AI运行的软环境就更不用说了，没有编程基础，甚至不是有几年开发经验的人能成功搭建出来？当然了你可以说没事的，你有设备，你也是高级开发人员，那么最后自问下当初的数学还有多少没有还给老师？？？本人前年开始了解AI，特别认可未来一定是AI的世界，网络的机器学习资料买了又买，最后卡在哪里？卡在数学上了，补习了概率又补习了统计，一眨眼19年来了，实现了啥?实现了我的数学梦！！！
+    19年5月接触到了华为云下的ModelArts平台，半个月后实现了搭建在小程序上图片识别的小模型。这才开始了我的AI梦！！！话不多说了，快去捣腾吧！！！
 
