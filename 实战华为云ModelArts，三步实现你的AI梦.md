@@ -18,3 +18,33 @@
 ![](http://static.zybuluo.com/mcqlyxx/ov70i157uxc07kmow2im94sb/6.jpg)
 
 ![](http://static.zybuluo.com/mcqlyxx/ualml5s3ri07lczqzlnboz04/7.jpg)
+
+输完保存即可
+    怎么样是不是三分钟就搞定了！！！接下来的操作嘛十分钟最多啦！！！
+    
+    二、使用自动学习构建你想识别啥就识别的识别应用
+    
+    窈窕淑女、君子好逑嘛，我们就来个美女识别咯！！！
+    
+    1) 创建一个OBS桶，桶名命名为“ai-course-beauty”，同时在创建的OBS桶下创建文件夹“/beauty/wife”。哈哈，一切尽在不言中。
+![](http://static.zybuluo.com/mcqlyxx/5hnsb6ucdhfy1ybzbd5fzikc/8.jpg)
+
+命名
+![](http://static.zybuluo.com/mcqlyxx/5nr3z1k5xc20uaipl1ku45yx/9.jpg)
+
+打开桶，找到对象菜单
+
+![](http://static.zybuluo.com/mcqlyxx/qdv61ds72qjtkrywunpyma0p/10.jpg)
+
+新建完毕
+    2）回到ModelArts直接打开自动学习菜单，点击图像分类下的创建项目。
+
+![](http://static.zybuluo.com/mcqlyxx/uu6lj5hy9uuwbnrldecyd218/11.jpg)
+
+ 按箭头点击即可
+选择刚刚建好的桶
+
+ ![](http://static.zybuluo.com/mcqlyxx/ip9xy8rfbkoi16aeqhut11wu/12.jpg)
+
+
+
