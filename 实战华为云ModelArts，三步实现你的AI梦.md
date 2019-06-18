@@ -2,3 +2,19 @@
 * 在最新公布的DAWNBenchmark成绩排名中，在图像识别（ResNet50-on-ImageNet，93%以上精度）的总训练时间上，华为云ModelArts以10分28秒的成绩，比第二名提速近44%，拿下最新全球第一。
 * 任何企业想运用人工智能技术就离不开深度学习训练这个核心模块，通常深度学习所需数据量和模型都很大，训练非常耗时，这也在一定程度上阻碍了深度学习应用的开发进度。很多人想了解，想学习人工智能技术都被卡在这步。
 * 但是AI真的遥不可及吗？NO、NO、NO。只要你按着我接下来的步骤，半小时就能让你体验下什么是AI、什么是深度学习。
+1. 云服务环境简单配置
+
+  超简单的两步：下载对象存储数据库OBS密钥，配置ModelArts访问密钥。目的就是让ModelArts平台可以把相关数据信息啊放到华为云数据库里面，就这么简单的目的，怎么实现呢，如下：
+ 1）进入我的凭证里面进行下载
+![](http://static.zybuluo.com/mcqlyxx/mthnxnc6ppjyvctpoyf4780i/4.jpg)
+
+下载credentials.csv文件
+
+![](http://static.zybuluo.com/mcqlyxx/5p95mtyn9ovqlwklvth79s7a/5.jpg)
+
+执行“新建访问密钥”操作，输入登陆密码和短信验证码后，密钥会自动生成并下载到本地，文件名为“credentials.csv”
+
+2）进入ModelArts输入刚刚下载文件里面的的“Access Key”和“Secret Access Key”信息。
+![](http://static.zybuluo.com/mcqlyxx/ov70i157uxc07kmow2im94sb/6.jpg)
+
+![](http://static.zybuluo.com/mcqlyxx/ualml5s3ri07lczqzlnboz04/7.jpg)
